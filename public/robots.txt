@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /verify-email
+Disallow: /confirm-password
+Disallow: /reset-password
+Disallow: /forgot-password
+
+Sitemap: /sitemap.xml

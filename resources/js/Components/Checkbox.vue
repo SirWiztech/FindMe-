@@ -1,0 +1,27 @@
+<script setup lang="ts">
+import { computed } from 'vue';
+import type { CheckboxProps } from '@/types';
+
+const emit = defineEmits(['update:checked']);
+
+const props = defineProps<CheckboxProps>();
+
+const proxyChecked = computed({
+    get() {
+        return props.checked;
+    },
+
+    set(val) {
+        emit('update:checked', val);
+    },
+});
+</script>
+
+<template>
+    <input
+        type="checkbox"
+        :value="value"
+        v-model="proxyChecked"
+        class="rounded border-gray-300 text-indigo-600 shadow-sm focus:ring-indigo-500"
+    />
+</template>
